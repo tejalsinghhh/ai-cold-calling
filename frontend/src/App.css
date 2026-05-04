@@ -1,0 +1,73 @@
+body{
+  margin:0;
+  font-family:sans-serif;
+}
+
+.login-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#8fa3b5;
+  position:relative;
+  overflow:hidden;
+}
+
+/* background circles */
+.circle{
+  position:absolute;
+  border-radius:50%;
+  background:linear-gradient(135deg,#3b82f6,#06b6d4);
+  filter:blur(40px);
+  opacity:0.7;
+}
+
+.circle1{
+  width:300px;
+  height:300px;
+  top:50px;
+  left:100px;
+}
+
+.circle2{
+  width:200px;
+  height:200px;
+  bottom:100px;
+  right:200px;
+}
+
+/* glass card */
+
+.login-card{
+  width:320px;
+  padding:40px;
+  border-radius:20px;
+  backdrop-filter: blur(25px);
+  background:rgba(255,255,255,0.25);
+  box-shadow:0 8px 40px rgba(0,0,0,0.25);
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+/* inputs */
+
+.login-card input{
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#333;
+  color:white;
+}
+
+/* login button */
+
+.login-card button{
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(90deg,#3b82f6,#06b6d4);
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
