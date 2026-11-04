@@ -37,11 +37,9 @@ router.post("/process", async (req, res) => {
     }
 
     // Run AI analysis in parallel
-    const [intent, sentiment, score] = await Promise.all([
-      detectIntent(transcript),
-      detectSentiment(transcript),
-      leadScore(transcript),
-    ]);
+    const intent = detectIntent(transcript);
+    const sentiment = detectSentiment(transcript);
+    const score = leadScore(intent, sentiment);
 
     const call = await Call.create({
       contact: contact || "Unknown",

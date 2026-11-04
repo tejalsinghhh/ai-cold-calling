@@ -1,3 +1,4 @@
+import mongoose from "mongoose";
 const callSchema = new mongoose.Schema(
   {
     customerName: {

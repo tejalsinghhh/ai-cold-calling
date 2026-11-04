@@ -6,8 +6,10 @@
     "dev": "nodemon src/server.js"
   },
   "dependencies": {
+    "cors": "^2.8.6",
     "dotenv": "^17.4.1",
     "mongoose": "^9.4.1",
-    "say": "^0.16.0"
+    "say": "^0.16.0",
+    "twilio": "^6.2.0"
   }
 }
